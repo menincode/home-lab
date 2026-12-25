@@ -15,6 +15,13 @@
         "DOKPLOY_URL": "https://dokploy.wmamedia.qzz.io/",
         "DOKPLOY_API_KEY": "PFvbcPaxYVRkaQNtqjteNkMWfvIGAoTuZrxUMYrkaiPPYEQtJvGmhszJwzzGqLwQ"
       }
+    },
+    "n8n-mcp": {
+      "type": "http",
+      "url": "https://n8n.wmamedia.qzz.io/mcp-server/http",
+      "headers": {
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzZDFhMTQzMy0wMTc4LTQ5OWMtODBjYy1iZDUzYTFhZjE1ZTMiLCJpc3MiOiJuOG4iLCJqdGkiOiI2ODFlZTczNi0wN2Y3LTQyNjMtYTRmYi03NGZhODIxYTIyNTkiLCJpYXQiOjE3OTc4OTQ5ODksImF1ZCI6Im1jcC1zZXJ2ZXItYXBpIn0.ufp-ABlNWEM_glfwPBOmIW2ng38rbxqM1HNDPw0W-Bo"
+      }
     }
   }
 }

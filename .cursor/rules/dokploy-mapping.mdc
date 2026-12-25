@@ -25,7 +25,8 @@ Khi deploy qua MCP (`project-0-01-home-lab-dokploy`):
 | `FHc79zEoeVYfPW4DaYfyC` | labs | `02-lab/2.1-decap-cms` |
 | `FzxrlAyMrZZauIPBDAv-6` | runner | `03-gh-runner` |
 | `7xzg9drtTMhxnVGkh7eQ_` | security | `05-security/5.1-artex-llm` |
+| `9LObzspegRVWMysIrsD00` | n8n | `06-n8n` |
 
-**environmentId (production):** infra `U76qM6mMSh2z50w_s6fkZ`, ai `uzVSvfMzQzWhKQLGKY5ap`, labs `2QppJte_7yJ7_ZTtsChjS`, security `A4uu16A-um9tusod2PM05`, runner `wg30dObdqVhvE1sV498Lg`.
+**environmentId (production):** infra `U76qM6mMSh2z50w_s6fkZ`, ai `uzVSvfMzQzWhKQLGKY5ap`, labs `2QppJte_7yJ7_ZTtsChjS`, security `A4uu16A-um9tusod2PM05`, runner `wg30dObdqVhvE1sV498Lg`, n8n `bdkSWNxUizUNfs2DwDX6p`.
 
-**Tunnel:** `router.wmamedia.qzz.io` → Omniroute; `router2.wmamedia.qzz.io` → 9router (chi tiết trong `CONTEXT.md`).
+**Tunnel:** `router.wmamedia.qzz.io` → Omniroute; `router2.wmamedia.qzz.io` → 9router; `n8n.wmamedia.qzz.io` → `n8n-dev:5678` (chi tiết trong `CONTEXT.md`).

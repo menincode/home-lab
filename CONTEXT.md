@@ -16,6 +16,7 @@ Cập nhật bảng dưới sau mỗi lần tạo/xóa Compose trên Dokploy (ho
 | `./02-lab/2.1-decap-cms/docker-compose.yml` | **labs** | `2.1-decap-cms` | `FHc79zEoeVYfPW4DaYfyC` | `labs-21-decap-cms-vms5mr` | docker-compose | true |
 | `./03-gh-runner/docker-compose.yml` | **runner** | `03-gh-runner` | `FzxrlAyMrZZauIPBDAv-6` | `runner-03-gh-runner-kyiqya` | docker-compose | true |
 | `./05-security/5.1-artex-llm/docker-compose.yml` | **security** | `5.1-artex-llm` | `7xzg9drtTMhxnVGkh7eQ_` | `security-51-artex-llm-kmt5km` | stack | false |
+| `./06-n8n/docker-compose.yml` | **n8n** | `06-n8n` | `9LObzspegRVWMysIrsD00` | `n8n-06-n8n-placeholder-4wnkhf` | stack | false |
 
 Env repo: stack thường dùng `.env.dokploy.generated` + `compose-saveEnvironment` (`createEnvFile: false` cho Swarm).
 
@@ -32,6 +33,7 @@ Env repo: stack thường dùng `.env.dokploy.generated` + `compose-saveEnvironm
 | **labs** | `hz2-EoX2j4Us0Dc3ibNcZ` | `2QppJte_7yJ7_ZTtsChjS` |
 | **security** | `_6nXIROi5RpaPVbvsMKAO` | `A4uu16A-um9tusod2PM05` |
 | **runner** | `Fwic2LFqY1NbO4_vfyZzm` | `wg30dObdqVhvE1sV498Lg` |
+| **n8n** | `kZbTCqZMt6-Q2KQp2jygy` | `bdkSWNxUizUNfs2DwDX6p` |
 | clipfetch-dev | `9_sDvtIW5CQjIS3mUxR5J` | `zW7481lq4yXZrx2dvzI-e` |
 | ycm-dev | `uFAhrbbddIJlQyqWhhe4F` | `hWRKnL54s1q2y5dosrQc-` |
 | gifit-dev | `MUzOhJHU2utaIX6YUZzwE` | `ByNSuyfjC6lxhvxpmClBE` |
@@ -43,6 +45,7 @@ Env repo: stack thường dùng `.env.dokploy.generated` + `compose-saveEnvironm
 | `dokploy.wmamedia.qzz.io` | `http://dokploy:3000` |
 | `router.wmamedia.qzz.io` | `http://infra-13-ai-router-yviz4s_ai-router:20128` |
 | `router2.wmamedia.qzz.io` | `http://infra-14-9router-noskxg_nine-router:20128` |
+| `n8n.wmamedia.qzz.io` | `http://n8n-dev:5678` (alias; hoặc `http://n8n-06-n8n-placeholder-4wnkhf_n8n:5678`) |
 
 Tunnel ID: `435b0ec2-4b1d-42fa-83fb-a09b91271053` (stack `01-infra-tunnel`).
 

@@ -4,7 +4,7 @@ import { fileURLToPath } from 'url';
 
 const dir = path.dirname(fileURLToPath(import.meta.url));
 const js = fs
-  .readFileSync(path.join(dir, 'build-digest-email-html.js'), 'utf8')
+  .readFileSync(path.join(dir, '..', 'ai-digest-email', 'build-digest-email-html.js'), 'utf8')
   .replace(/^\/\/[^\n]*\n/, '');
 
 const userContentExpr =
